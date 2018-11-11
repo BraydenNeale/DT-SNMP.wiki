@@ -1,1 +1,1 @@
-Welcome to the Dynatrace-SNMP wiki!
+Dynatrace-SNMP wiki!
