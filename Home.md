@@ -1,8 +1,14 @@
-Dynatrace-SNMP Example images
+# Dynatrace-SNMP Example images
 
+## Display
+### Custom Dashboard
 [[/images/dashboard.PNG|Example dashboard]]
-[[/images/custom_metrics.PNG|Custom metrics]]
-[[/images/disk_utilisation.PNG|Disk utilisation]]
-[[/images/incoming_traffic.PNG|Incoming traffic]]
-[[/images/technologies.PNG|Technology overview page]]
-[[/images/device_page.PNG|Device overview page]]
+### Technology Overview
+[[/images/technology.PNG|Technology overview page]]
+[[/images/technology2.PNG|Technology group page]]
+[[/images/overview_metrics.PNG|Device metrics]]
+
+## Configuration
+[[/images/config.PNG|Configuration settings]]
+[[/images/metrics_p1.PNG|Metrics page 1]]
+[[/images/metrics_p2.PNG|Metrics page 2]]
