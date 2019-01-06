@@ -3,10 +3,14 @@
 ## Display
 ### Custom Dashboard
 [[/images/dashboard.PNG|Example dashboard]]
+[[/images/custom_chart_memory.PNG|Create custom chart]]
 ### Technology Overview
 [[/images/technology.PNG|Technology overview page]]
-[[/images/technology2.PNG|Technology group page]]
-[[/images/overview_metrics.PNG|Device metrics]]
+[[/images/group_overview.PNG|Technology group page]]
+[[/images/device_hrmib.PNG|Device host metrics]]
+[[/images/device_ifmib.PNG|Device network metrics]]
+[[/images/details_hrmib.PNG|HOST-RESOURCE_MIB metrics]]
+[[/images/details_ifmib.PNG|IF-MIB metrics]]
 
 ## Configuration
 [[/images/config.PNG|Configuration settings]]
